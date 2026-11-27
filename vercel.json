@@ -1,11 +1,9 @@
 {
-  "framework": "vite",
-  "buildCommand": "vite build",
-  "outputDirectory": "dist",
+  "framework": null,
+  "installCommand": "echo prebuilt - nothing to install",
+  "buildCommand": "echo prebuilt - nothing to build",
+  "outputDirectory": ".",
   "rewrites": [
-    {
-      "source": "/(.*)",
-      "destination": "/index.html"
-    }
+    { "source": "/(.*)", "destination": "/index.html" }
   ]
 }
