@@ -1,9 +1,7 @@
 {
   "framework": null,
-  "installCommand": "echo prebuilt - nothing to install",
-  "buildCommand": "echo prebuilt - nothing to build",
+  "installCommand": "echo skip",
+  "buildCommand": "echo skip",
   "outputDirectory": ".",
-  "rewrites": [
-    { "source": "/(.*)", "destination": "/index.html" }
-  ]
+  "rewrites": [{ "source": "/((?!assets/|api/|images/|.*\\.[a-z0-9]+$).*)", "destination": "/index.html" }]
 }
